@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Portfolio</title>
+<link rel="stylesheet" href="style.css">
+<link rel="JavaScript" href="script.js">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h1>My Portfolio</h1>
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button id="themeBtn">🌙</button>
+    </nav>
+</header>
+
+<section class="hero" >
+    <img
+        src="images/prachiti.png" width="300px"
+        alt="Profile picture of portfolio owner">
+
+    <h2>Hello, I'm Prachiti Mangesh Sutar</h2>
+    <p>Aspiring Web Developer</p>
+</section>
+
+<section id="about"style="text-align: center;">
+    <h2>About Me</h2>
+    <p>
+        I am passionate about web development and creating
+        responsive websites using HTML, CSS, and JavaScript.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">GitHub</div>
+        <div class="skill">Responsive Design</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project-grid">
+
+        <article class="card">
+            <h3>Portfolio Website</h3>
+            <p>Responsive portfolio built with HTML, CSS and JS.</p>
+        </article>
+
+        <article class="card">
+            <h3>Weather App</h3>
+            <p>Weather dashboard using API integration.</p>
+        </article>
+
+        <article class="card">
+            <h3>Task Manager</h3>
+            <p>Interactive task management application.</p>
+        </article>
+
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+
+        <label for="name">Name</label>
+        <input id="name" type="text" required>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+
+    <p id="response"></p>
+</section>
+
+<footer>
+    <p>© 2026 prachiti sutar</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
